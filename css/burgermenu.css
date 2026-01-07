@@ -1,0 +1,107 @@
+/*----------+----------| BURGER BUTTON |*/
+.burger {
+  height: 3lh;
+  aspect-ratio: 1/1;
+  margin: 1lh;
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  align-self: end;
+  outline: none;
+  background-color: inherit;
+  border: none;
+  cursor: pointer;
+  .line {
+    width: 100%;
+    height: 3px;
+    border-radius: 1lh;
+    background-color: var(--color-offwhite);
+    transition: 300ms linear;
+  }
+}
+@media screen and (width<=800px) {
+  .nav_active {
+    background: linear-gradient(-0.25turn, var(--color-orange_trans), var(--color-grey));
+  }
+  .burger {
+    width: 3lh;
+    display: flex;
+  }
+  .burger:not(.active):hover {
+    .line:nth-child(1) {
+      transform: translate(0lh, 1.5lh) rotate(90deg);
+      align-self: center;
+      transition: 200ms linear;
+    }
+    .line:nth-child(2) {
+      transform: rotate(45deg) translate(0.5lh, 1lh);
+      width: 75%;
+      transition: 200ms linear;
+    }
+    .line:nth-child(3) {
+      transform: rotate(-45deg) translate(1lh, 0.5lh);
+      width: 75%;
+      transition: 200ms linear;
+    }
+  }
+  .burger.active {
+    .line:nth-child(1) {
+      transform: rotate(-45deg) translate(-1lh, 0.5lh);
+      width: 75%;
+      transition: 200ms linear;
+    }
+    .line:nth-child(2) {
+      transform: rotate(45deg) translate(0.5lh, -1lh);
+      width: 75%;
+      transition: 200ms linear;
+    }
+    .line:nth-child(3) {
+      transform: translate(0lh, -1lh) rotate(90deg);
+      align-self: center;
+      transition: 200ms linear;
+    }
+  }
+  /*----------| BURGER MENU |*/
+  header {
+    height: 4lh;
+  }
+  nav {
+    position: absolute;
+    top: 0;
+    width: 50%;
+    flex-direction: column;
+    justify-self: end;
+    .menu {
+      transition: 300ms;
+      height: 0;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      gap: 1lh;
+      li {
+        width: 100%;
+        a {
+          width: 100%;
+          padding: 0.25lh;
+          padding-right: 1lh;
+          text-align: right;
+        }
+        a:not(.nav_active):hover {
+          background: linear-gradient(-0.25turn, var(--color-dark_grey), var(--color-grey));
+        }
+      }
+    }
+  }
+  nav.active {
+    transition: 300ms;
+    height: fit-content;
+    background-color: var(--color-grey);
+    border: 1px solid var(--color-light_grey);
+    border-top: none;
+    .menu {
+      transition: 300ms;
+      height: auto;
+      padding: 1lh 0;
+    }
+  }
+}

@@ -1,0 +1,209 @@
+html {
+  font-family: sans-serif;
+  /*----------| COLOURS |*/
+  --color-orange: #f80;
+  --color-orange_trans: rgba(255, 136, 0, 0.25);
+  --color-offwhite: #ddd;
+  --color-light_grey: #bbb;
+  --color-grey: #252525;
+  --color-dark_grey: #202020;
+
+  /*----------| FONTS |*/
+}
+
+/*----------+----------+----------| TEXT ELEMENTS |*/
+/*----------+----------| HERO |*/
+.hero {
+  font-family: "cinzel";
+  /*-----| Standard Size |*/
+  /*| font-size: 200px;
+  /*-----| Scalable Size |*/
+  /*| font-size: 12vw;
+  /*-----| Phone Resolution Size |*/
+  /*| font-size: 16vw;
+  /*----------+----------*/
+  font-size: 12vw;
+  font-weight: 600;
+  line-height: 80%;
+  color: var(--color-offwhite);
+}
+.hero_var {
+  font-family: "cinzel";
+  /*-----| Standard Size |*/
+  /*| font-size: 150px;
+  /*-----| Scalable Size |*/
+  /*| font-size: 9vw;
+    /*-----| Phone Resolution Size |*/
+  /*| font-size: 12vw;
+  /*----------+----------*/
+  font-size: 9vw;
+  font-weight: 600;
+  line-height: 100%;
+  color: var(--color-orange);
+}
+sub {
+  font-family: "Ysabeau SC";
+  /*-----| Standard Size |*/
+  /*| font-size: 50px;
+  /*-----| Scalable Size |*/
+  /*| font-size: 3vw;
+  /*-----| Phone Resolution Size |*/
+  /*| font-size: 6vw;
+  /*----------+----------*/
+  font-size: 3vw;
+  font-weight: 100;
+  line-height: 100%;
+  color: var(--color-offwhite);
+  margin-left: 0;
+}
+/*----------+----------| H1 |*/
+h1 {
+  font-family: "cinzel";
+  /*-----| Standard Size |*/
+  /*| font-size: 120px;
+  /*-----| Scalable Size |*/
+  /*| font-size: 7.2vw;
+  /*-----| Phone Resolution Size |*/
+  /*| font-size: 9.5vw;
+  /*----------+----------*/
+  font-size: 7.2vw;
+  font-weight: 700;
+  line-height: 100%;
+  color: var(--color-offwhite);
+}
+.h1_var {
+  font-family: "cinzel";
+  /*-----| Standard Size |*/
+  /*| font-size: 60px;
+  /*-----| Scalable Size |*/
+  /*| font-size: 3.6vw;
+    /*-----| Phone Resolution Size |*/
+  /*| font-size: 6vw;
+  /*----------+----------*/
+  font-size: 3.6vw;
+  font-weight: 400;
+  line-height: 100%;
+  color: var(--color-orange);
+}
+/*----------+----------| H2 |*/
+h2 {
+  font-family: "cinzel";
+  /*-----| Standard Size |*/
+  /*| font-size: 80px;
+  /*-----| Scalable Size |*/
+  /*| font-size: 4.8vw;
+  /*-----| Phone Resolution Size |*/
+  /*| font-size: 6vw;
+  /*----------+----------*/
+  font-size: 4.8vw;
+  font-weight: 400;
+  line-height: 100%;
+  color: var(--color-offwhite);
+}
+.h2_var {
+  font-family: "pirata one";
+  /*-----| Standard Size |*/
+  /*| font-size: 100px;
+  /*-----| Scalable Size |*/
+  /*| font-size: 6vw;
+  /*-----| Phone Resolution Size |*/
+  /*| font-size: 8vw;
+  /*----------+----------*/
+  font-size: 6vw;
+  line-height: 100%;
+  letter-spacing: 5%;
+  color: var(--color-light_grey);
+}
+.subh2 {
+  font-family: "ysabeau SC";
+  /*-----| Standard Size |*/
+  /*| font-size: 30px;
+  /*-----| Scalable Size |*/
+  /*| font-size: 1.8vw;
+  /*-----| Phone Resolution Size |*/
+  /*| font-size: 14px;
+  /*----------+----------*/
+  font-size: 1.8vw;
+  font-weight: 400;
+  line-height: 150%;
+  color: var(--color-orange);
+}
+/*----------+----------| H3 |*/
+h3 {
+  font-family: "cinzel";
+  /*-----| Standard Size |*/
+  /*| font-size: 30px;
+  /*-----| Scalable Size |*/
+  /*| font-size: 1.8vw;
+  /*-----| Phone Resolution Size |*/
+  /*| font-size: 14px;
+  /*----------+----------*/
+  font-size: 1.8vw;
+  font-weight: 900;
+  line-height: 100%;
+  color: var(--color-offwhite);
+}
+/*----------+----------| H4 |*/
+h4 {
+  font-family: "cinzel";
+  /*-----| Standard Size |*/
+  /*| font-size: 25px;
+  /*-----| Scalable Size |*/
+  /*| font-size: 1.5vw;
+  /*-----| Phone Resolution Size |*/
+  /*| font-size: 16px;
+  /*----------+----------*/
+  font-size: 1.5vw;
+  font-weight: 400;
+  line-height: 100%;
+  color: var(--color-orange);
+  margin-bottom: 0.25lh;
+}
+/*----------+----------| P |*/
+p {
+  font-family: "ysabeau Office";
+  /*-----| Standard Size |*/
+  /*| font-size: 16px;
+  /*-----| Scalable Size |*/
+  /*| font-size: 0.96vw;
+    /*-----| Phone Resolution Size |*/
+  /*| font-size: 14px;
+  /*----------+----------*/
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 100%;
+  color: var(--color-offwhite);
+  margin-bottom: 0.5lh;
+}
+/*----------+----------| NAV |*/
+.nav_subtext {
+  font-family: "cinzel";
+  /*-----| Standard Size |*/
+  /*| font-size: 20px;
+  /*-----| Scalable Size |*/
+  /*| font-size: 1.2vw;
+  /*-----| Phone Resolution Size |*/
+  /*| font-size: 14px;
+  /*----------+----------*/
+  font-size: 1.2vw;
+  font-weight: 900;
+  line-height: 100%;
+  letter-spacing: 10%;
+  color: var(--color-offwhite);
+  margin-left: 3px;
+}
+.nav_text {
+  font-family: "ysabeau SC";
+  /*-----| Standard Size |*/
+  /*| font-size: 40px;
+  /*-----| Scalable Size |*/
+  /*| font-size: 2.4vw;
+  /*-----| Phone Resolution Size |*/
+  /*| font-size: 5vw;
+  /*----------+----------*/
+  font-size: 2.4vw;
+  font-weight: 100;
+  line-height: 100%;
+  letter-spacing: -5%;
+  color: var(--color-offwhite);
+}

@@ -1,0 +1,137 @@
+.edu_theme {
+  margin: 0 1vw;
+  padding: 1vw;
+  padding-top: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2lh;
+  background-color: var(--color-grey);
+  border-radius: 1lh;
+  .theme_info {
+    display: flex;
+    flex-direction: column;
+    p {
+      text-align: left;
+    }
+    p:first-of-type {
+      padding-left: 0.5lh;
+      padding-bottom: 0.5lh;
+    }
+    p:last-of-type {
+      padding: 0.5lh;
+      background-color: var(--color-dark_grey);
+    }
+  }
+}
+.theme_project {
+  padding: 1lh 1vw;
+  border-top: 1px solid var(--color-orange_trans);
+}
+
+.article_heading {
+  width: 100%;
+  margin-bottom: 0.5lh;
+  display: flex;
+  flex-direction: row;
+  h3 {
+    width: fit-content;
+  }
+  h3:first-of-type {
+    padding-right: 0.5em;
+  }
+}
+.article_img {
+  width: 50%;
+  aspect-ratio: 5/3;
+  float: right;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 1.5lh;
+  background-color: var(--color-orange_trans);
+}
+
+h4:not(:first-of-type) {
+  margin-top: 1lh;
+}
+/*----------| Billeder |----------*/
+#img1 {
+  width: 50%;
+  margin: 0 0 1lh 1lh;
+  float: right;
+}
+#img2 {
+  margin: 1lh 0 0 0;
+  width: 40%;
+}
+#img3 {
+  width: 66%;
+  margin: 1lh 1lh 1lh 0;
+  float: left;
+}
+#img4 {
+  width: 50%;
+  float: right;
+}
+#img5 {
+  width: 50%;
+  float: left;
+  margin: 1lh 1lh 1lh 0;
+}
+#img6 {
+  width: 100%;
+  padding: 1lh 3vw;
+}
+#img7 {
+  width: 33%;
+  float: right;
+  margin: 1lh 0 1lh 1lh;
+}
+#img8 {
+  width: 50%;
+}
+#img9 {
+  width: 50%;
+  float: right;
+}
+#img10 {
+  width: 50%;
+}
+p > a {
+  color: var(--color-orange);
+}
+
+/*----------| LAYOUT |----------*/
+
+/*| TEMA ODD |*/
+.edu_theme:nth-of-type(2n + 1) {
+  .theme_info {
+    display: flex;
+    justify-content: right;
+    text-align: right;
+  }
+  .theme_project:nth-of-type(2n) {
+    text-align: right;
+    .article_heading {
+      justify-content: right;
+    }
+    .article_img {
+      float: left;
+    }
+  }
+}
+/*| TEMA EVEN |*/
+.edu_theme:nth-of-type(2n) {
+  .theme_heading {
+    text-align: right;
+  }
+  .article_content {
+    text-align: right;
+  }
+  .article_heading {
+    justify-content: right;
+  }
+  .article_img {
+    float: left;
+  }
+}

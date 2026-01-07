@@ -1,0 +1,26 @@
+section:nth-of-type(2n) {
+  text-align: right;
+}
+
+#personal {
+  img {
+    width: 33%;
+    float: left;
+    filter: grayscale(0.75);
+    margin: 1lh 1lh 0 0;
+  }
+}
+#work {
+  img {
+    width: 40%;
+    float: right;
+    margin: 1lh 1lh 0 1lh;
+  }
+}
+
+p {
+  margin-bottom: 2lh;
+}
+#personal *:not(h2) {
+  margin-top: 2lh;
+}
